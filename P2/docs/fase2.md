@@ -1,7 +1,3 @@
-# Fase 2 — SLOs medibles del sistema
-
-El documento principal de objetivos de nivel de servicio del proyecto se encuentra aquí:
-
-- [SLOs del proyecto](./slo.md)
-
-En `slo.md` se definen los SLIs, SLOs, ventanas de medición, presupuestos de error, alertas, políticas y responsables para disponibilidad de la API, latencia p95 y creación correcta de órdenes.
+# Fase 2 — Niveles de servicio
+Proyecto: Mesa de ayuda con tickets y notificaciones. [SLOs y protocolo](slo.md) · [Reporte P02](../practicas/P02/README.md) · [Arquitectura](arquitectura/README.md) · [F2 de referencia](https://github.com/erickvladd/SD/blob/main/proytecto/docs/F2-sla-slo.md).
+Se mantienen las tres metas de F2 y se añaden ventanas de 30 días y política de presupuesto para la práctica. Las mediciones son propuestas, no resultados.

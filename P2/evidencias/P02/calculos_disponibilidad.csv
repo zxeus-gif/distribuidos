@@ -1,0 +1,6 @@
+escenario,formula,disponibilidad_decimal,disponibilidad_porcentaje,minutos_30_dias
+piloto,0.995,0.9950000000,99.50000,216.00
+comparacion individual,0.995*0.995,0.9900250000,99.00250,430.92
+comparacion redundante,0.9999*0.9995,0.9994000500,99.94001,25.92
+individual con S3 critico,0.995*0.995*0.999,0.9890349750,98.90350,473.69
+redundante con S3 critico,0.9999*0.9995*0.999,0.9984006500,99.84006,69.09
